@@ -1,0 +1,137 @@
+body {
+  background-color: rgba(139, 90, 43, 0.15);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.block1{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 80px;
+}
+.tx1{
+  color: rgba(139, 90, 43, 0.8);
+  font-size: 18px;
+  letter-spacing: 3px;
+  font-weight: 600;
+}
+.card1{
+  background-color: rgba(255, 255, 255, 0.95);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+  border: 1px solid rgba(139, 90, 43, 0.2);
+}
+.tx3{
+  margin-top: -15px;
+  color: rgba(139, 90, 43, 0.9);
+}
+.tx2{
+  font-size: 32px;
+  color: #3d3d3d;
+}
+.tx3{
+  font-size: 24px;
+}
+.txt{
+  color: rgba(100, 100, 100, 0.85);
+  font-size: 14px;
+  margin: 6px 0;
+  line-height: 1.4;
+}
+.tx4{
+  font-size: 32px;
+  color: #8B4513;
+  margin-top: 20px;
+}
+.ts1{
+  color: rgba(150, 150, 150, 0.8);
+  font-size: 18px;
+  margin-left: 20px;
+}
+.ph1{
+  border-radius: 12px;
+  width: 350px;
+  height: 450px;
+  object-fit: cover;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+.ph1:hover{
+  box-shadow: 0 8px 30px rgba(139, 90, 43, 0.3);
+  transition: 0.5s;
+  transform: scale(1.02);
+}
+.ph2{
+  width: 25px;
+  border-radius: 20px;
+  border: none;
+}
+.ph2:hover{
+ background-image: url(photo/photo_2025-11-18_16-10-34.jpg);
+ background-position: none;
+ background-repeat: initial;
+ background-size: cover;
+}
+.bt1{
+  padding: 12px 24px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 200px;
+  margin-left: 0;
+  background-color: #8B4513;
+  color: white;
+  border: none;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 15px;
+}
+.bt1:hover{
+  background-color: #654321;
+  color: white;
+  box-shadow: 0 5px 20px rgba(139, 90, 43, 0.4);
+  transition: 0.3s;
+  transform: translateY(-2px);
+}
+.icon {
+  width: 20px;
+  height: 20px;
+  background-image: url('photo/photo_2025-11-18_15-53-04.jpg');
+  background-size: cover;
+  border: none;
+  border-radius: 3px;
+}
+.bt1:hover .icon {
+  background-image: url('photo/photo_2025-11-18_16-10-34.jpg');
+  transition: 0.3s;
+}
+
+.game-btn {
+  display: block;
+  padding: 12px 24px;
+  border-radius: 8px;
+  width: 200px;
+  margin-top: 10px;
+  background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+  color: white;
+  border: none;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  box-shadow: 0 5px 15px rgba(255, 107, 53, 0.3);
+}
+
+.game-btn:hover {
+  background: linear-gradient(135deg, #ff5722 0%, #f57c00 100%);
+  box-shadow: 0 8px 25px rgba(255, 107, 53, 0.5);
+  transform: translateY(-2px);
+  transition: 0.3s;
+}
